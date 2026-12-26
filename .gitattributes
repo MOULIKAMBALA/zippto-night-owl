@@ -1,0 +1,7 @@
+# Preserve the exact bytes covered by the release audit.
+/app.py -text
+/filters.json -text
+/summary.json -text
+/night_owl_brand.svg -text
+/.streamlit/config.toml -text
+/requirements.txt -text
