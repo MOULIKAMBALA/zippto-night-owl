@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 250" role="img" aria-labelledby="title desc">
+  <title id="title">Zippto Night Owl</title>
+  <desc id="desc">Original owl mascot, a moonlit city skyline, and the Zippto wordmark.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#171334"/>
+      <stop offset=".58" stop-color="#211B4C"/>
+      <stop offset="1" stop-color="#11182D"/>
+    </linearGradient>
+    <linearGradient id="owl" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#C4B5FD"/>
+      <stop offset="1" stop-color="#8B5CF6"/>
+    </linearGradient>
+    <filter id="glow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="9" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="1200" height="250" rx="28" fill="url(#sky)"/>
+  <circle cx="1065" cy="58" r="31" fill="#F2E9C9" opacity=".92" filter="url(#glow)"/>
+  <circle cx="1078" cy="48" r="30" fill="#211B4C"/>
+  <g fill="#B8B8E8" opacity=".6">
+    <circle cx="963" cy="42" r="2"/><circle cx="1012" cy="91" r="2"/>
+    <circle cx="1133" cy="104" r="2"/><circle cx="931" cy="113" r="1.5"/>
+    <circle cx="1105" cy="28" r="1.5"/><circle cx="990" cy="122" r="1.5"/>
+  </g>
+  <path d="M0 206h76v-45h48v45h30v-72h49v72h31v-34h47v34h30v-59h55v59h45v-83h58v83h31v-43h43v43h38v-65h60v65h31v-40h51v40h40v-54h53v54h42v-87h62v87h39v-46h56v46h42v-69h58v69h45v44H0z" fill="#0A1021"/>
+  <g fill="#A78BFA" opacity=".67">
+    <path d="M88 173h7v8h-7zm18 0h7v8h-7zm-18 17h7v8h-7zm92-20h7v8h-7zm19 0h7v8h-7zm-19 18h7v8h-7zm124-4h7v8h-7zm65-27h7v8h-7zm19 0h7v8h-7zm-19 18h7v8h-7zm70-16h7v8h-7zm18 0h7v8h-7zm82-7h7v8h-7zm18 0h7v8h-7zm-18 18h7v8h-7zm112-12h7v8h-7zm18 0h7v8h-7zm-18 18h7v8h-7zm90-28h7v8h-7zm18 0h7v8h-7zm-18 18h7v8h-7z"/>
+  </g>
+  <g transform="translate(650 88)">
+    <path d="M14 42 3 19q25 4 38 22M106 42l11-23q-25 4-38 22" fill="url(#owl)"/>
+    <path d="M13 44c0-25 21-43 47-43s47 18 47 43v49c0 25-21 43-47 43S13 118 13 93z" fill="url(#owl)"/>
+    <ellipse cx="39" cy="57" rx="19" ry="22" fill="#11162A"/>
+    <ellipse cx="81" cy="57" rx="19" ry="22" fill="#11162A"/>
+    <circle cx="40" cy="58" r="10" fill="#F8FAFC"/><circle cx="80" cy="58" r="10" fill="#F8FAFC"/>
+    <circle cx="43" cy="58" r="4.5" fill="#171334"/><circle cx="77" cy="58" r="4.5" fill="#171334"/>
+    <path d="m60 70-10 13h20z" fill="#FBBF24"/>
+    <path d="M25 108q16-10 35 0 19-10 35 0l-9 24H34z" fill="#D9D4FF" opacity=".9"/>
+    <path d="M47 140v9m26-9v9m-35 2h20m10 0h20" stroke="#FBBF24" stroke-width="4" stroke-linecap="round"/>
+    <path d="M55 92h10l-6 10h8l-14 17 4-13h-8z" fill="#211B4C"/>
+  </g>
+  <g transform="translate(64 71)">
+    <path d="M0 13h27l-3 15H8l-5 25h28" fill="none" stroke="#C4B5FD" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M9 10h33l-7 12H20l-4 18h16" fill="none" stroke="#60A5FA" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="12" cy="61" r="4" fill="#34D399"/><circle cx="28" cy="61" r="4" fill="#34D399"/>
+    <text x="54" y="46" fill="#F6F4FF" font-family="Inter,Segoe UI,sans-serif" font-size="48" font-weight="800" letter-spacing="2">ZIP</text>
+    <text x="158" y="46" fill="#C4B5FD" font-family="Inter,Segoe UI,sans-serif" font-size="48" font-weight="800" letter-spacing="2">PTO</text>
+    <text x="57" y="77" fill="#B7B8D3" font-family="Inter,Segoe UI,sans-serif" font-size="16" font-weight="600" letter-spacing="4">NIGHT OWL  /  OPERATIONS INTELLIGENCE</text>
+  </g>
+  <path d="M22 219h1156" stroke="#6D5BD0" stroke-opacity=".42"/>
+</svg>

@@ -1,0 +1,29 @@
+[theme]
+base = "dark"
+primaryColor = "#A78BFA"
+backgroundColor = "#0B1020"
+secondaryBackgroundColor = "#151A2E"
+textColor = "#F3F4F6"
+font = "sans serif"
+baseRadius = "large"
+borderColor = "#2D3150"
+dataframeHeaderBackgroundColor = "#191F38"
+chartCategoricalColors = ["#A78BFA", "#60A5FA", "#34D399", "#F472B6", "#FBBF24", "#38BDF8"]
+chartSequentialColors = ["#211A43", "#34285E", "#493979", "#604A95", "#785CB0", "#9273C2", "#AD8BD2", "#C6A7E0", "#DDC5EC", "#F0E2F7"]
+chartDivergingColors = ["#A8324A", "#C54B61", "#DD6A78", "#EE9296", "#F7B9B2", "#CBB9D8", "#A896D2", "#8975C6", "#6A58B5", "#4D3D9D"]
+metricValueFontSize = "1.8rem"
+metricValueFontWeight = 700
+paddingTop = "1rem"
+paddingBottom = "2rem"
+
+[theme.sidebar]
+backgroundColor = "#11162A"
+secondaryBackgroundColor = "#171D33"
+textColor = "#E8EAF4"
+borderColor = "#2D3150"
+
+[server]
+# Local dashboard only while fine-grained queries can isolate records.
+address = "127.0.0.1"
+headless = true
+maxUploadSize = 10
